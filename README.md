@@ -1,8 +1,6 @@
 # Multivariable Calculus: Google Colab notebooks
 
 Free, ready-to-run Python programs for the book **Multivariable Calculus**
-(for the Faculty of Computing: Computer Science, Software Engineering, Information Technology,
-Artificial Intelligence, Data Science and Cyber Security)
 by Dr. Abdul Rauf Khan and Ubaid ur Rehman Asghar.
 
 Every solved example and every application program in the book has its own small QR code.
